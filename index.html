@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Essence - Каталог ароматів</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <i class="fas fa-gem"></i>
+                    <span>Essence</span>
+                </div>
+                <nav class="main-nav">
+                    <a href="#" class="nav-link active">Головна</a>
+                    <a href="#" class="nav-link">Каталог</a>
+                    <a href="#" class="nav-link">Чоловічі</a>
+                    <a href="#" class="nav-link">Жіночі</a>
+                    <a href="#" class="nav-link">Про нас</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Знайди свій унікальний аромат</h1>
+                <p class="hero-subtitle">Каталог ароматів з фільтрами за брендом, категорією та нотами</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <div class="layout">
+                <!-- Sidebar Filters -->
+                <aside class="sidebar">
+                    <div class="filter-section">
+                        <h3 class="filter-title">
+                            <i class="fas fa-sliders-h"></i>
+                            Фільтри
+                        </h3>
+
+                        <!-- Price Filter -->
+
+
+                        <!-- Brand Filter -->
+                        <div class="filter-group">
+                            <h4>Бренд</h4>
+                            <div class="checkbox-group">
+                                <label class="checkbox">
+                                    <input type="checkbox" checked>
+                                    <span class="checkmark"></span>
+                                    Tom Ford
+                                </label>
+                                <label class="checkbox">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    Le Labo
+                                </label>
+                                <label class="checkbox">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    Maison Francis Kurkdjian
+                                </label>
+                                <label class="checkbox">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    Creed
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Gender Filter -->
+                        <div class="filter-group">
+                            <h4>Категорія</h4>
+                            <div class="filter-buttons">
+                                <button class="filter-btn active">Усі</button>
+                                <button class="filter-btn">Чоловічі</button>
+                                <button class="filter-btn">Жіночі</button>
+                                <button class="filter-btn">Унісекс</button>
+                            </div>
+                        </div>
+
+                        <!-- Notes Filter -->
+                        <div class="filter-group">
+                            <h4>Ноти</h4>
+                            <div class="tags">
+                                <span class="tag active">Шкіряні</span>
+                                <span class="tag">Деревні</span>
+                                <span class="tag">Пряні</span>
+                                <span class="tag">Квіткові</span>
+                                <span class="tag">Цитрусові</span>
+                                <span class="tag">Мускус</span>
+                            </div>
+                        </div>
+
+                        <div class="filter-actions">
+                            <button class="apply-filters">Застосувати фільтри</button>
+                            <button class="reset-filters">Скинути</button>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Products Grid -->
+                <section class="products">
+                    <div class="products-header">
+                        <h2>Каталог ароматів</h2>
+                        <div class="products-stats">
+                            <span class="products-count">Знайдено 4 аромати</span>
+                            <div class="sort-options">
+                                <select class="sort-select">
+                                    <option>За популярністю</option>
+                                    <option>За назвою</option>
+                                    <option>За брендом</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="products-grid">
+                        <!-- Product 1 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="./images/noir leather.jpg" alt="Noir Leather - Tom Ford" class="product-img">
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">Noir Leather</h3>
+                                <p class="product-brand">Tom Ford</p>
+                                <p class="product-notes">Шкіра, пачулі, березовий дьоготь</p>
+                                <div class="product-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span class="rating-value">4.5</span>
+                                </div>
+                                <button class="add-to-cart">Додати до улюбленого</button>
+                            </div>
+                        </div>
+
+                        <!-- Product 2 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="./images/santal33.jpg" alt="Santal 33 - Le Labo" class="product-img">
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">Santal 33</h3>
+                                <p class="product-brand">Le Labo</p>
+                                <p class="product-notes">Сандал, папір, ірис, амброксан</p>
+                                <div class="product-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span class="rating-value">5.0</span>
+                                </div>
+                                <button class="add-to-cart">Додати до улюбленого</button>
+                            </div>
+                        </div>
+
+                        <!-- Product 3 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="./images/baccarat rouge 540.jpg" alt="Baccarat Rouge 540 - Maison Francis Kurkdjian" class="product-img">
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">Baccarat Rouge 540</h3>
+                                <p class="product-brand">Maison Francis Kurkdjian</p>
+                                <p class="product-notes">Шафран, жасмин, кедр, амброксан</p>
+                                <div class="product-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                    <span class="rating-value">4.0</span>
+                                </div>
+                                <button class="add-to-cart">Додати до улюбленого</button>
+                            </div>
+                        </div>
+
+                        <!-- Product 4 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="./images/tobacco vanille.jpg" alt="Tobacco Vanille - Tom Ford" class="product-img">
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">Tobacco Vanille</h3>
+                                <p class="product-brand">Tom Ford</p>
+                                <p class="product-notes">Тютюн, ваниль, какао, Tonka bean</p>
+                                <div class="product-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span class="rating-value">4.5</span>
+                                </div>
+                                <button class="add-to-cart">Додати до улюбленого</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Essence</h3>
+                    <p>Каталог для підбору унікальних ароматів</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакти</h4>
+                    <p>info@essence.com</p>
+                    <p>+380 96 889 9199</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Соціальні мережі</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Essence. Всі права захищені.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Інтерактивність для фільтрів
+        document.addEventListener('DOMContentLoaded', function() {
+            // Активні кнопки
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const parent = this.parentElement;
+                    if (parent.classList.contains('price-buttons') || 
+                        parent.classList.contains('filter-buttons')) {
+                        parent.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                    }
+                    this.classList.add('active');
+                });
+            });
+
+            // Активні теги
+            const tags = document.querySelectorAll('.tag');
+            tags.forEach(tag => {
+                tag.addEventListener('click', function() {
+                    this.classList.toggle('active');
+                });
+            });
+
+            // Скидання фільтрів
+            const resetBtn = document.querySelector('.reset-filters');
+            resetBtn.addEventListener('click', function() {
+                document.querySelectorAll('.checkbox input').forEach(cb => cb.checked = false);
+                document.querySelectorAll('.tag').forEach(tag => tag.classList.remove('active'));
+                document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+                document.querySelectorAll('.filter-btn')[0].classList.add('active');
+                document.querySelectorAll('.filter-btn')[3].classList.add('active');
+            });
+
+            // Додавання до улюбленого
+            const addToCartButtons = document.querySelectorAll('.add-to-cart');
+            addToCartButtons.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const productName = this.closest('.product-info').querySelector('.product-name').textContent;
+                    this.textContent = 'Додано до улюбленого ✓';
+                    this.style.background = '#27ae60';
+                    setTimeout(() => {
+                        this.textContent = 'Додати до улюбленого';
+                        this.style.background = '';
+                    }, 2000);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
